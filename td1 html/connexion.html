@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>connexion</title>
+    <style>
+        section{
+            width: 50%;
+            border: 2px solid ;
+            border-radius: 5px;
+            margin-left: 25%;
+        }
+        h4{
+            text-align: center;
+            background-color: lightgray;
+            padding: 10px;
+        }
+        #infos{
+            background-color: skyblue;
+            margin: 5px;
+            color: rgb(10, 105, 143);
+            padding: 12px;
+            border-radius: 5px;
+        }
+        input{
+            padding: 5px;
+            border-radius: 5px;
+            width: 80%;
+            margin: 13px;
+        }
+        button{
+            padding: 6px;
+            color: white;
+            border-radius: 5px;
+        }
+        .divBtn button{
+            background-color: rgb(9, 135, 177);
+            border-color: skyblue;            
+
+        }
+        .divBtn{
+            margin-left: 70%;
+        }
+        #gh{
+            background-color: darkorange;
+        }
+        #tf{
+            background-color: rgb(5, 70, 155);
+        }
+        #kn{
+            background-color: rgb(5, 175, 5);
+        }
+        .Akk{
+            margin: 15px;
+            margin-left: 20%;
+        }
+        input{
+            margin: left 25%; ;
+        }
+    </style>
+</head>
+
+<body>
+    <section>
+        <h4>Espace étudiants</h4>
+        <div id="infos">Veuillez renseiner le nom de l'utilisateur et le mot de passe</div>
+        <form>
+            <div>
+                <span class="icon">
+                    <i class="fa fa-user"></i>
+                </span>
+                <input type="text" placeholder="Nom d'utilisateur">
+            </div>
+            <div>
+                <span class="icon">
+                    <i class="fa fa-lock"></i>
+                </span>
+                <input type="password" placeholder="Mot de passe">
+            </div>
+            <div class="divBtn">
+                <button>Se connecter</button>
+            </div>
+
+        </form>
+        <div class="Akk">
+            <button id="gh">Mot de passe oublié?</button>
+            <button id="tf">vérifier autorisation?</button>
+            <a href="compte.html"><button id="kn">créer un compte</button></a>
+        </div>
+    </section>
+    
+</body>
+
+</html>
